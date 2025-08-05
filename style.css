@@ -1,0 +1,59 @@
+*,*::after,*::before {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    box-sizing: border-box;
+}
+
+
+html,body {
+    height: 100%;
+}
+
+
+body {
+    background-image: url(img/bg.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#container {
+
+border-radius: 20px;
+padding: 25px 15px;
+width: 85%;
+text-align: center;
+    /* From https://css.glass */
+background: rgba(255, 255, 255, 0.15);
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(6.8px);
+-webkit-backdrop-filter: blur(6.8px);
+border: 1px solid rgba(255, 255, 255, 0.55);
+
+}
+#container p {
+    font-size: 25px;
+    font-weight: bold;
+    color: #262626;
+    margin-bottom: 10px;
+}
+#container h4 {
+    display: inline-block;
+    color: #fff;
+    background-color: #262626;
+    padding: 10px 15px;
+    border-radius: 5px;
+
+}
+#container button {
+    display: block;
+    width: 150px;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 10px auto 0;
+    border: 0;
+    cursor: pointer;
+}
